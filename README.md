@@ -1,4 +1,4 @@
-# Evaluated RAG System for Snowflake & dbt Documentation
+# snowflake_dbt_rag
 
 ![Eval Gate](https://github.com/GSLAHARI/snowflake_dbt_rag/actions/workflows/eval.yml/badge.svg)
 
